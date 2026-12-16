@@ -1,0 +1,14 @@
+[
+    "Recency",
+    "Frequency",
+    "Monetary",
+    "Total_Quantity",
+    "Average_Unit_Price",
+    "Total_Products",
+    "Active_Purchase_Days",
+    "Average_Order_Value",
+    "Average_Purchase_Interval",
+    "Purchase_Interval_Std",
+    "Recent_30_Day_Revenue",
+    "Recent_90_Day_Revenue"
+]

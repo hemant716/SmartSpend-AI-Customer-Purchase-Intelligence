@@ -1,0 +1,13 @@
+Feature,Mean_Absolute_SHAP,Model
+Active_Purchase_Days,0.6284656,Revenue
+Monetary,0.4368303,Revenue
+Recency,0.16010255,Revenue
+Average_Purchase_Interval,0.14311412,Revenue
+Total_Quantity,0.12712231,Revenue
+Frequency,0.12300482,Revenue
+Total_Products,0.10881354,Revenue
+Average_Unit_Price,0.095518656,Revenue
+Average_Order_Value,0.09471306,Revenue
+Recent_90_Day_Revenue,0.06815051,Revenue
+Purchase_Interval_Std,0.063555144,Revenue
+Recent_30_Day_Revenue,0.045414586,Revenue

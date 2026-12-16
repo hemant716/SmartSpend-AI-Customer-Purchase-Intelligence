@@ -1,0 +1,25 @@
+Feature,Mean_Absolute_SHAP,Model
+Active_Purchase_Days,0.05632222933044357,Repeat Purchase
+Frequency,0.03808263278869039,Repeat Purchase
+Monetary,0.03621021232560735,Repeat Purchase
+Total_Quantity,0.020843850168027228,Repeat Purchase
+Recency,0.019974834816092794,Repeat Purchase
+Total_Products,0.01591872289780863,Repeat Purchase
+Average_Purchase_Interval,0.015544634158015685,Repeat Purchase
+Recent_90_Day_Revenue,0.013348780641504498,Repeat Purchase
+Purchase_Interval_Std,0.009599771271008634,Repeat Purchase
+Average_Order_Value,0.008483640642937048,Repeat Purchase
+Average_Unit_Price,0.006752217000110112,Repeat Purchase
+Recent_30_Day_Revenue,0.0033488801091012617,Repeat Purchase
+Active_Purchase_Days,0.6284655928611755,Revenue
+Monetary,0.4368303120136261,Revenue
+Recency,0.16010254621505737,Revenue
+Average_Purchase_Interval,0.1431141197681427,Revenue
+Total_Quantity,0.12712231278419495,Revenue
+Frequency,0.12300481647253036,Revenue
+Total_Products,0.10881353914737701,Revenue
+Average_Unit_Price,0.09551865607500076,Revenue
+Average_Order_Value,0.09471306204795837,Revenue
+Recent_90_Day_Revenue,0.06815051287412643,Revenue
+Purchase_Interval_Std,0.06355514377355576,Revenue
+Recent_30_Day_Revenue,0.04541458562016487,Revenue

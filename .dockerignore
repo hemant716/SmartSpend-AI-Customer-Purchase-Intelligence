@@ -1,0 +1,17 @@
+.git/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+.env
+.env.*
+
+mlflow.db
+mlartifacts/
+
+data/raw/
+notebooks/
+reports/
+
+*.pyc
+*.log

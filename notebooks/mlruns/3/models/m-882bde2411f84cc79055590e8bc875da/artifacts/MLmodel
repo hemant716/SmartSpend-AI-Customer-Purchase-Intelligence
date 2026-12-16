@@ -1,0 +1,23 @@
+artifact_path: "file:d:/projects/SmartSpend AI \u2013 Customer Purchase Intelligence/notebooks/mlruns/3/models/m-882bde2411f84cc79055590e8bc875da/artifacts"
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.17
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-882bde2411f84cc79055590e8bc875da
+model_size_bytes: 30015
+model_uuid: m-882bde2411f84cc79055590e8bc875da
+prompts: null
+run_id: cf766ac357df4d4b9e5874fcb95be79e
+utc_time_created: '2026-12-16 14:39:25.287162'
